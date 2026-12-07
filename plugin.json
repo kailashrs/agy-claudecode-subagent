@@ -1,0 +1,11 @@
+{
+  "name": "claude-subagent",
+  "displayName": "Claude Code Subagent",
+  "description": "Invoke Claude Code as async Antigravity subagents with role presets (researcher, reviewer, coder, autonomous), git worktree isolation, and multi-turn session resumption.",
+  "version": "1.0.0",
+  "suggestedPrompts": [
+    "Have a Claude Code reviewer subagent critique my current git diff",
+    "Run two parallel Claude Code subagents in worktrees to implement and test a feature",
+    "Use a Claude Code researcher subagent to trace how authentication works here"
+  ]
+}

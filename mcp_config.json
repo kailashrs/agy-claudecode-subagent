@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "claude-subagent": {
+      "command": "python3",
+      "args": [
+        "server.py"
+      ],
+      "timeoutSeconds": -1
+    }
+  }
+}
